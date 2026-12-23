@@ -19,13 +19,13 @@ Apresentar serviços profissionais, trabalhos entregues, estudos de caso, proces
 1. As duas experiências devem ter objetivos, públicos e jornadas próprios.
 2. Conteúdo, identidade e componentes podem ser compartilhados quando houver benefício real, sem forçar uma experiência única.
 3. A estrutura técnica final (monorepo, duas aplicações, domínios e estratégia de deploy) permanece em avaliação até auditoria técnica.
-4. Preservar a identidade oficial `ogarotodev` e o símbolo da coruja sem redesenhá-lo ou alterá-lo.
+4. Preservar a identidade oficial `o_garotodev` e o símbolo da coruja sem redesenhá-lo ou alterá-lo. A fonte oficial é o repositório `BrunoSSilva9/o_garotodev` (ver `docs/03-design/IDENTIDADE_VISUAL.md`).
 5. Não manter a linguagem visual “Codex do Mago” como direção do redesign.
 6. Priorizar credibilidade, clareza, acessibilidade, desempenho, segurança e manutenção.
 7. Não anunciar serviços, resultados, prêmios ou competências sem evidência suficiente.
 
 ## Contexto técnico inicial
-A branch `main` já contém uma aplicação React/TypeScript/Vite e documentação técnica anterior (`AGENTS.md` e `CLAUDE.md`). Essa documentação deve ser auditada e reconciliada com a nova direção. O código existente é ponto de partida, não uma especificação imutável.
+A branch `main` já contém uma aplicação React/TypeScript/Vite com a identidade legada "Codex do Mago". A especificação antiga foi movida para `docs/legacy/AGENTS-codex-do-mago.md` e não tem autoridade. O `CLAUDE.md` registra o estado técnico verificado. O código existente é ponto de partida, não uma especificação imutável.
 
 ## Contexto de conteúdo conhecido
 - Formação em Sistemas de Informação na Unifesspa; conclusão e colação previstas para março de 2027.
@@ -36,4 +36,4 @@ A branch `main` já contém uma aplicação React/TypeScript/Vite e documentaç�
 
 ## Fora de escopo nesta fase
 - Implementar a nova arquitetura ou redesenhar telas antes de concluir a auditoria e aprovar a arquitetura.
-- Presumir que a antiga página freelancer foi recuperada: ela estava em uma branch local já excluída. Seus conteúdos e funcionalidades precisam ser reconstruídos a partir de informações recuperáveis e validação do responsável.
+- Recuperar ou reutilizar a antiga página freelancer. Por decisão de Bruno (ADR 0002), a carta de serviços será concebida e desenvolvida do zero. Nenhum conteúdo, código, componente, interface ou estrutura da implementação antiga será usado, nem como referência.
