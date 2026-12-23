@@ -22,7 +22,7 @@ Ainda não foi decidido:
 - quais pacotes, componentes ou dados serão compartilhados;
 - como será a infraestrutura final de deploy.
 
-Essas decisões dependem de auditoria do código atual, recuperação do contexto da antiga página freelancer e comparação de alternativas.
+Essas decisões dependem de auditoria do código atual, do levantamento e da validação dos requisitos da nova carta de serviços, concebida do zero (ADR 0002), e da comparação de alternativas.
 
 ## Consequências
 - Cada experiência terá proposta de valor, arquitetura de informação e jornada próprias.
@@ -32,3 +32,6 @@ Essas decisões dependem de auditoria do código atual, recuperação do context
 
 ## Alternativas consideradas
 Manter uma única página com uma seção de serviços foi considerada insuficiente para a intenção de separar públicos e experiências. A decisão por duas experiências independentes foi aprovada pelo responsável.
+
+## Histórico de atualizações
+- 2026-12-23: alteração textual na seção "O que esta decisão não define" para refletir a ADR 0002. A decisão arquitetural original permanece inalterada.

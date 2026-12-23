@@ -27,8 +27,11 @@ Cases podem ser compartilhados, mas a narrativa deve mudar:
 - Portfólio: decisões técnicas, arquitetura, stack, qualidade e aprendizado.
 - Carta de serviços: contexto do cliente/problema, solução entregue, benefícios e escopo de trabalhos semelhantes.
 
+## Decisões
+- A carta de serviços será concebida e desenvolvida do zero (ADR 0002). A antiga página freelancer não será recuperada nem usada como referência.
+
 ## Em aberto
-- Recuperação/reconstrução do conteúdo da antiga página freelancer.
+- Se a carta de serviços será uma experiência tecnicamente independente ou integrada à aplicação do portfólio. A decisão será tomada na fase de arquitetura, por ADR.
 - Definição dos serviços realmente ofertados.
 - Processo comercial, prazos, orçamento e manutenção.
 - Domínio, identidade verbal e estratégia de publicação.
